@@ -40,9 +40,9 @@ data[500, 2] # 500th row, 2nd column
 ## to look for certain strings open data and filter
 ```
 
-## Fall Question 11
+## Fall Question 9
 
 ```{r}
-
+  
 ```
 
